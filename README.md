@@ -84,7 +84,7 @@ Optional tooling is detected at runtime: `ufw` / `firewalld` / `nftables` / `ipt
 ## Installation
 
 ```bash
-git clone https://github.com/<your-org>/ssh-setup.git
+git clone https://github.com/Drejelt/Safe-SSH-Hardening.git
 cd ssh-setup
 chmod +x ssh-setup.sh
 sudo ./ssh-setup.sh --port 2222 --user alice
